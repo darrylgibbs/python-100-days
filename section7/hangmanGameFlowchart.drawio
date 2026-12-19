@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="5d1JfeUlOcmbJqf-bzk3">
+    <mxGraphModel dx="910" dy="1477" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JND3JoOXRu46YZIlBDt0-5" edge="1" parent="1" source="JND3JoOXRu46YZIlBDt0-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="JND3JoOXRu46YZIlBDt0-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JND3JoOXRu46YZIlBDt0-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Start game" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="JND3JoOXRu46YZIlBDt0-10" edge="1" parent="1" source="JND3JoOXRu46YZIlBDt0-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="JND3JoOXRu46YZIlBDt0-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JND3JoOXRu46YZIlBDt0-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Select random 5 letter word from list" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="JND3JoOXRu46YZIlBDt0-13" edge="1" parent="1" source="JND3JoOXRu46YZIlBDt0-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="JND3JoOXRu46YZIlBDt0-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JND3JoOXRu46YZIlBDt0-14" edge="1" parent="1" source="JND3JoOXRu46YZIlBDt0-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="JND3JoOXRu46YZIlBDt0-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JND3JoOXRu46YZIlBDt0-8" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="Player guesses letter from word" vertex="1">
+          <mxGeometry height="160" width="175" x="338" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-12" edge="1" parent="1" source="gEvbkTH7SPKjeqC1zcu5-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="JND3JoOXRu46YZIlBDt0-8">
+          <mxGeometry relative="1" x="-0.0245" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="740" />
+              <mxPoint x="750" y="340" />
+              <mxPoint x="425.5" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-15" edge="1" parent="1" source="JND3JoOXRu46YZIlBDt0-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="gEvbkTH7SPKjeqC1zcu5-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JND3JoOXRu46YZIlBDt0-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#005700;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#008a00;" value="Add letter to the blanked word on screen" vertex="1">
+          <mxGeometry height="80" width="160" x="550" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-5" edge="1" parent="1" source="JND3JoOXRu46YZIlBDt0-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="gEvbkTH7SPKjeqC1zcu5-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JND3JoOXRu46YZIlBDt0-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#B20000;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#e51400;" value="Remove a life, print that on screen and request to try again" vertex="1">
+          <mxGeometry height="80" width="160" x="120" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Correct" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Incorrect" vertex="1">
+          <mxGeometry height="30" width="60" x="220" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-6" edge="1" parent="1" source="gEvbkTH7SPKjeqC1zcu5-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="JND3JoOXRu46YZIlBDt0-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="50" y="730" />
+              <mxPoint x="50" y="340" />
+              <mxPoint x="425.5" y="340" />
+            </Array>
+            <mxPoint x="50" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-9" edge="1" parent="1" source="gEvbkTH7SPKjeqC1zcu5-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="gEvbkTH7SPKjeqC1zcu5-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="Still has lives remaining" vertex="1">
+          <mxGeometry height="160" width="175" x="112.5" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="60" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#A50040;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#d80073;" value="GAME OVER - You Lose" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Yes" vertex="1">
+          <mxGeometry height="50" width="70" x="750" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-20" edge="1" parent="1" source="gEvbkTH7SPKjeqC1zcu5-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="gEvbkTH7SPKjeqC1zcu5-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-14" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="More letters to guess?" vertex="1">
+          <mxGeometry height="160" width="175" x="542.5" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="gEvbkTH7SPKjeqC1zcu5-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#005700;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#008a00;" value="YOU WIN!!" vertex="1">
+          <mxGeometry height="60" width="120" x="570" y="910" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
